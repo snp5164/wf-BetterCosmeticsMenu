@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>InstantCosmetics</AssemblyName>
+    <GDWeavePath>/home/snp/.config/r2modmanPlus-local/WEBFISHING/profiles/read if cute/GDWeave/core</GDWeavePath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="GDWeave">
+      <HintPath>$(GDWeavePath)/GDWeave.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Serilog">
+      <HintPath>$(GDWeavePath)/Serilog.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

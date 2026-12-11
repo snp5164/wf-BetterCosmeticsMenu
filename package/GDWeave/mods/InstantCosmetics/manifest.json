@@ -1,0 +1,11 @@
+{
+  "Id": "InstantCosmetics",
+  "AssemblyPath": "InstantCosmetics.dll",
+  "Dependencies": [],
+  "Metadata": {
+    "Name": "InstantCosmetics",
+    "Author": "snp.cat",
+    "Version": "1.0.0",
+    "Description": "Make cosmetics in your inventory load VERY fast"
+  }
+}
