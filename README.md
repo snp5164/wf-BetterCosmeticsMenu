@@ -51,3 +51,4 @@ dotnet build -c Release -p:GDWeavePath="<path to GDWeave/core>"
 This mod is released under the [MIT License](LICENSE), because [Fuck GPL :)](https://fuckgpl.com)
 
 ## Made with 💙 by your favorite Glaceon :3
+### Credit to Bug Messiah for the icon!
