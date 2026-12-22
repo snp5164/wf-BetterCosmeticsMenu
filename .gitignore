@@ -1,4 +1,4 @@
 bin/
 obj/
 *.zip
-package/GDWeave/mods/InstantCosmetics/*.dll
+package/GDWeave/mods/BetterCosmeticsMenu/*.dll

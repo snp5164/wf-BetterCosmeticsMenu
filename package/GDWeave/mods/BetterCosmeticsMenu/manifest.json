@@ -1,0 +1,11 @@
+{
+  "Id": "BetterCosmeticsMenu",
+  "AssemblyPath": "BetterCosmeticsMenu.dll",
+  "Dependencies": [],
+  "Metadata": {
+    "Name": "BetterCosmeticsMenu",
+    "Author": "snp.cat",
+    "Version": "1.1.0",
+    "Description": "Miscellaneous improvements to the cosmetics menu"
+  }
+}

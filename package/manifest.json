@@ -1,7 +1,7 @@
 {
-  "name": "InstantCosmetics",
-  "version_number": "1.0.1",
-  "website_url": "https://github.com/snp5164/wf-InstantCosmetics",
-  "description": "Make cosmetics in your inventory load VERY fast",
+  "name": "BetterCosmeticsMenu",
+  "version_number": "1.1.0",
+  "website_url": "https://github.com/snp5164/wf-BetterCosmeticsMenu",
+  "description": "Miscellaneous improvements to the cosmetics menu",
   "dependencies": ["NotNet-GDWeave-2.0.14"]
 }
