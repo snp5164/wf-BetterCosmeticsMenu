@@ -10,6 +10,8 @@ First and foremost, the game *really* struggles to load so many cosmetics, and e
 
 Second, with so many cosmetics, it can be very difficult to find the exact mods that add them, which is a problem when you want to let someone know exactly which mod to get to fix anything that's missing from their view.
 
+This mod was made to provide fixes to these issues and make the customization process easier and faster.
+
 <details>
 <summary>Expand this section for an explanation on why vanilla backpack loading is so slow</summary>
 
