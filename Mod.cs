@@ -10,6 +10,7 @@ public class Mod : IMod {
         mod.RegisterScriptMod(new FastLookup());
         mod.RegisterScriptMod(new SkipUnchangedRefresh());
         mod.RegisterScriptMod(new ShowSourceMod());
+        mod.RegisterScriptMod(new FixTooltipHeight());
     }
     public void Dispose() { }
 }
@@ -101,6 +102,30 @@ class ShowSourceMod : IScriptMod {
         t.InsertRange(lineEnd + 1, ScriptTokenizer.Tokenize(
             "if \".\" in id: $tooltip_node.body += \"\n[color=#b48141]from \" + id.left(id.find_last(\".\")) + \"[/color]\"", 1));
 
+        return t;
+    }
+}
+
+// in tooltip.gd, makes the tooltip size follow the text's height instead of the label's current size
+// we do this by using "get_content_height()" instead of "body.rect_size.y" for the height calc
+// this is kiiiinda hacky?? i think???? but if it ain't broke... well okay it was broke but now it's fixed so who gaf
+class FixTooltipHeight : IScriptMod {
+    public bool ShouldRun(string path) => path == "res://Scenes/Singletons/Tooltips/tooltip.gdc";
+
+    public IEnumerable<Token> Modify(string path, IEnumerable<Token> tokens) {
+        var t = tokens.ToList();
+        for (var i = 0; i + 5 < t.Count; i++) {
+            if (t[i] is IdentifierToken { Name: "body" }
+                && t[i + 2] is IdentifierToken { Name: "rect_size" }
+                && t[i + 4] is IdentifierToken { Name: "y" }
+                && t[i + 5].Type == TokenType.OpAdd) {
+
+                t[i + 2] = new IdentifierToken("get_content_height");
+                t[i + 3] = new Token(TokenType.ParenthesisOpen);
+                t[i + 4] = new Token(TokenType.ParenthesisClose);
+                break;
+            }
+        }
         return t;
     }
 }

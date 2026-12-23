@@ -46,6 +46,8 @@ There can still be the rare case of re-opening the backpack while a rebuild is h
 ### 5. Add origin mod labels
 Each modded cosmetic now has an additional line of text in its description that tells you which mod it comes from. Vanilla cosmetics have no added text so now it's also easier to make vanilla compatible outfits without having to remember which ones are and aren't amongst your huge list.
 
+For some reason this patch made description tooltips too big, so a separate patch had to be made to make their height match the lines of text. Thank you lamedev 🙂 Your code is Very Functional 🙂🙂🙂
+
 #### [COMING SOON] 6. Search function
 I plan to add a search bar to let you look for cosmetics by name or mod (maybe a filter list could be added?), this is still conceptual though as I haven't figured out a way to do this that actually works. If by any chance you've found a way to do this please make a pull request!!!!!!!
 

@@ -1,3 +1,7 @@
+## 1.1.1
+- Fix description tooltips being too big
+- Fix dependencies
+
 ## 1.1.0
 - Mod rebrand
 - Added origin mod labels

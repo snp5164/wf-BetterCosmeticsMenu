@@ -1,11 +1,11 @@
 {
   "Id": "BetterCosmeticsMenu",
   "AssemblyPath": "BetterCosmeticsMenu.dll",
-  "Dependencies": [],
+  "Dependencies": ["NotNet.GDWeave", "Sulayre.Lure"],
   "Metadata": {
     "Name": "BetterCosmeticsMenu",
     "Author": "snp.cat",
-    "Version": "1.1.0",
+    "Version": "1.1.1",
     "Description": "Miscellaneous improvements to the cosmetics menu"
   }
 }

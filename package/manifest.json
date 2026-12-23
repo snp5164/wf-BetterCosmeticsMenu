@@ -1,7 +1,7 @@
 {
   "name": "BetterCosmeticsMenu",
-  "version_number": "1.1.0",
+  "version_number": "1.1.1",
   "website_url": "https://github.com/snp5164/wf-BetterCosmeticsMenu",
   "description": "Miscellaneous improvements to the cosmetics menu",
-  "dependencies": ["NotNet-GDWeave-2.0.14"]
+  "dependencies": ["NotNet-GDWeave-2.0.14", "TeamLure-LureRefreshed-4.3.1"]
 }
