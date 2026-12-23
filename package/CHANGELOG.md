@@ -1,3 +1,6 @@
+## 1.1.2
+- Fix the dependencies fix (lol)
+
 ## 1.1.1
 - Fix description tooltips being too big
 - Fix dependencies
